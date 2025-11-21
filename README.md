@@ -1,2 +1,2 @@
-# HTML
+# JS
 kaleem or code
